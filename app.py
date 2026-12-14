@@ -259,10 +259,10 @@ st.markdown("---")
 
 st.subheader("📈 2-Year Mean Citedness")
 st.markdown(
-    "Measures the average number of citations received in 2024 and 2025 by items published in *Seismica* during the prior two years (analogous to 2-Year Journal Impact Factor)."
+    "Measures the average number of citations received in 2024, 2025 and 2026 by items published in *Seismica* during the prior two years (analogous to 2-Year Journal Impact Factor)."
 )
 
-target_years = [2024, 2025]
+target_years = [2024, 2025, 2026]
 citedness_records = []
 
 if not cby_df.empty:
